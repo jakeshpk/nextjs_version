@@ -69,6 +69,8 @@ export async function getBlogPostBySlug(slug) {
     featured: data.featured || false,
     readTime: data.readTime || '3 min read',
     metaTitle: data.metaTitle || '',
+    coverImageAlt: data.coverImageAlt || data.title || '',
+    coverImageCaption: data.coverImageCaption || '',
     metaDescription: data.metaDescription || '',
     canonical: data.canonical || '',
     contentHtml,

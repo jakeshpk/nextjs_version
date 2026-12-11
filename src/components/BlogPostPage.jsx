@@ -223,7 +223,7 @@ export default function BlogPostPage({ post, relatedPosts }) {
             <div className="relative h-64 md:h-96">
               <Image
                 src={post.coverImage}
-                alt={post.title}
+                alt={post.coverImageAlt || post.title}
                 fill
                 sizes="(max-width: 1024px) 100vw, 900px"
                 className="object-cover"
@@ -231,6 +231,11 @@ export default function BlogPostPage({ post, relatedPosts }) {
               />
             </div>
           </div>
+          {post.coverImageCaption && (
+            <p className="mt-3 text-center text-sm text-slate-500 italic">
+              {post.coverImageCaption}
+            </p>
+          )}
         </div>
       )}
 
